@@ -14,8 +14,8 @@ export const initDB = async () => {
     await pool.query(`
       CREATE TABLE IF NOT EXISTS users(
       id SERIAL PRIMARY KEY,
-      name VARCHAR(255) NOT NULL,
-      email VARCHAR(255) UNIQUE NOT NULL,
+      name VARCHAR(150) NOT NULL,
+      email VARCHAR(150) UNIQUE NOT NULL,
       password VARCHAR(255) NOT NULL,
       role VARCHAR(20) NOT NULL DEFAULT 'attendee' CHECK (role IN ('attendee', 'organizer')),
       created_at TIMESTAMP  NOT NULL DEFAULT CURRENT_TIMESTAMP,
@@ -29,7 +29,7 @@ export const initDB = async () => {
         id SERIAL PRIMARY KEY,
         title VARCHAR(255) NOT NULL,
         description TEXT NOT NULL,
-        category VARCHAR(20) NOT NULL CHECK (category IN ('tech', 'music', 'workshop')),
+        category VARCHAR(30) NOT NULL CHECK (category IN ('tech', 'music', 'workshop')),
         date TIMESTAMP NOT NULL,
         location TEXT NOT NULL,
         total_seats INTEGER NOT NULL CHECK (total_seats>0),

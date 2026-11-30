@@ -21,7 +21,7 @@ export const globalErrorHandler = (
   }
 
   // Handle unexpected server errors
-  console.error("Unexpected Error:", error);
+  console.error("unexpected Error:", error);
 
   return res.status(500).json({
     success: false,
