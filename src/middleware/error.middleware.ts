@@ -1,9 +1,8 @@
-import type { Request, Response, NextFunction } from "express";
+import type { Response, NextFunction } from "express";
 import { AppError } from "../utils/AppError";
 
 export const globalErrorHandler = (
   error: unknown,
-  req: Request,
   res: Response,
   next: NextFunction,
 ) => {

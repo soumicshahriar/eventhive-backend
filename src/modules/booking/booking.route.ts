@@ -7,22 +7,22 @@ const roles = {
   attendee: "attendee",
 } as const;
 const router = Router();
-router.post(
-  "/",
-  authMiddleware(roles.attendee, roles.organizer),
-  bookingController.bookEventTicket,
-);
+// router.post(
+//   "/",
+//   authMiddleware(roles.attendee, roles.organizer),
+//   bookingController.bookEventTicket,
+// );
 
-router.get(
-  "/",
-  authMiddleware(roles.attendee, roles.organizer),
-  bookingController.getUserBooking,
-);
+// router.get(
+//   "/",
+//   authMiddleware(roles.attendee, roles.organizer),
+//   bookingController.getUserBooking,
+// );
 
-router.patch(
-  "/:id/cancel",
-  authMiddleware(roles.attendee, roles.organizer),
-  bookingController.cancelBooking,
-);
+// router.patch(
+//   "/:id/cancel",
+//   authMiddleware(roles.attendee, roles.organizer),
+//   bookingController.cancelBooking,
+// );
 
 export const bookingRoute = router;
