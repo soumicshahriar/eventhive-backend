@@ -21,7 +21,7 @@ A RESTful backend for managing events, user authentication, ticket bookings, and
 | `pg` | Native PostgreSQL driver |
 | JWT | Authentication |
 | bcrypt | Password hashing |
-| Zod | Request validation |
+
 
 **Database:** PostgreSQL (Neon)  
 **Deployment:** Vercel
@@ -173,28 +173,15 @@ Create a `.env` file in the project root.
 
 ```env
 PORT=3000
-
 DATABASE_URL="postgresql://username:password@host:5432/database?sslmode=require"
-
 JWT_SECRET="your_strong_random_secret"
 JWT_EXPIRES_IN=7d
 ```
 
 Never commit your actual `.env` file or database credentials.
 
-### 4. Initialize the database
 
-```bash
-npm run db:init
-```
-
-Alternatively, execute the SQL schema manually:
-
-```bash
-psql "$DATABASE_URL" -f schema.sql
-```
-
-### 5. Start the development server
+### 4. Start the development server
 
 ```bash
 npm run dev
@@ -213,9 +200,7 @@ http://localhost:3000
 | `npm run dev` | Start development server |
 | `npm run build` | Compile TypeScript |
 | `npm start` | Start production server |
-| `npm run typecheck` | Run TypeScript type checking |
-| `npm run smoke` | Run end-to-end smoke tests |
-| `npm run db:init` | Initialize database schema |
+
 
 ## Deployment
 
@@ -224,9 +209,8 @@ The application is deployed on Vercel, with Neon PostgreSQL as the database prov
 ### Deployment Steps
 
 1. Create a PostgreSQL database using [Neon](https://neon.tech/).
-2. Execute `schema.sql` against the database.
-3. Import the GitHub repository into [Vercel](https://vercel.com/).
-4. Configure the following environment variables in Vercel:
+2. Import the GitHub repository into [Vercel](https://vercel.com/).
+3. Configure the following environment variables in Vercel:
 
 ```env
 DATABASE_URL=your_neon_connection_string
@@ -239,8 +223,6 @@ JWT_EXPIRES_IN=7d
 
 **Live API:** https://eventhive-one.vercel.app/
 
-**Health check:** https://eventhive-one.vercel.app/health
-
 Note: Vercel supports Express application detection. Confirm that the application entry point exports the Express instance before deployment. The local `npm start` command is not necessarily a Vercel deployment configuration requirement.
 
 ## API Documentation
@@ -248,7 +230,7 @@ Note: Vercel supports Express application detection. Confirm that the applicatio
 **Base URL**
 
 ```text
-https://eventhive-one.vercel.app/api/v1
+https://eventhive-one.vercel.app/
 ```
 
 ### Authentication
@@ -399,27 +381,6 @@ The server calculates `total_price` using the event's ticket price and the reque
 }
 ```
 
-## Testing
-
-EventHive includes an end-to-end smoke test script.
-
-Run the server and execute:
-
-```bash
-npm run smoke
-```
-
-TypeScript validation:
-
-```bash
-npm run typecheck
-```
-
-Production build:
-
-```bash
-npm run build
-```
 
 ## Interview Discussion
 
