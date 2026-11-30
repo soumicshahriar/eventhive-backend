@@ -3,7 +3,7 @@
 Event & ticket booking backend: Node.js 22, Express 5, TypeScript (strict), raw SQL on PostgreSQL via `pg` (no ORM), JWT auth, bcrypt, Zod validation.
 
 - **Live URL:** https://eventhive-one.vercel.app/
-- **GitHub:** https://github.com/YOUR-USERNAME/eventhive-api
+- **GitHub:** https://github.com/soumicshahriar/eventhive-backend
 - **Interview video:** https://drive.google.com/... _(replace)_
 
 ## Architecture
