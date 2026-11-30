@@ -14,11 +14,10 @@ Feature-based modules, each layered `route → controller → service → reposi
 src/
   app.ts, server.ts
   config/        env.ts, db.ts (Pool + withTransaction)
-  middleware/    auth, validate (Zod), error (centralized handler)
+  middleware/    auth, error (centralized handler)
   types/         express.d.ts (adds req.user)
-  utils/         AppError, response helper, pg error helpers
+  utils/         AppError
   modules/       auth/  event/  booking/
-schema.sql       tables + CHECK / UNIQUE / NOT NULL / FK constraints
 ```
 
 Seat-changing operations (book, cancel, update seats, delete) run in a transaction and lock the event row with `SELECT ... FOR UPDATE`, so concurrent requests cannot oversell.
@@ -38,16 +37,16 @@ Scripts: `npm run build`, `npm start`, `npm run typecheck`, `npm run smoke` (end
 
 ```
 PORT=3000
-DATABASE_URL=postgresql://user:password@host:5432/eventhive?sslmode=require
-JWT_SECRET=change-this-to-a-long-random-string
+DATABASE_URL="postgresql://neondb_owner:npg_6Y4tTZDGaLjm@ep-billowing-bonus-bia1quo2-pooler.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=verify-full&channel_binding=require"
+JWT_SECRET="sdfds$sdklfg!dfg#df@fd*sdfjs^sdf+dsfd=sdfds$f#df@l!fghupgfudfs98gdsmn489$#"
 JWT_EXPIRES_IN=7d
 ```
 
-### Deploy (Render + Neon)
+### Deploy (vercel)
 
-1. Create a Neon (or Supabase/Aiven) database, run `schema.sql` on it, copy the connection string.
-2. Create a Render Web Service from the GitHub repo.
-   - Build command: `npm install --include=dev && npm run build`
+1. Create a Neon database, run `schema.sql` on it, copy the connection string.
+2. Create a vercel Web Service from the GitHub repo.
+   - Build command: ` npm run build`
    - Start command: `npm start`
    - Environment: `DATABASE_URL`, `JWT_SECRET`, `JWT_EXPIRES_IN`
 3. Open `https://<your-app>.onrender.com/health` to confirm it is up.
