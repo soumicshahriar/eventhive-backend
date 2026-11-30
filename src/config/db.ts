@@ -8,7 +8,7 @@ export const pool = new Pool({
 export const initDB = async () => {
   try {
     // create database table here
-    // console.log("database connected");
+    console.log("database connected");
 
     // users table
     await pool.query(`

@@ -1,7 +1,6 @@
 import type { Request, Response } from "express";
 import { bookingService } from "./booking.service";
 import { AppError } from "../../utils/AppError";
-import { resolveTlsa } from "dns";
 
 const bookEventTicket = async (req: Request, res: Response) => {
   const result = await bookingService.bookEventTicket(

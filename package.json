@@ -4,8 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "node dist/server.js",
     "dev": "tsx --watch ./src/server.ts ",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsup"
   },
   "keywords": [],
   "type": "module",
@@ -23,6 +24,7 @@
     "jsonwebtoken": "^9.0.3",
     "pg": "^8.23.1",
     "postgres": "^4.1.1",
+    "tsup": "^9.0.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },

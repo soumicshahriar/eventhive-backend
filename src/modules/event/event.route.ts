@@ -1,13 +1,13 @@
-import { Router } from "express";
-import { eventsController } from "./event.controller";
-import authMiddleware from "../../middleware/auth.middleware";
+// import { Router } from "express";
+// import { eventsController } from "./event.controller";
+// import authMiddleware from "../../middleware/auth.middleware";
 
-const router = Router();
+// const router = Router();
 
-const roles = {
-  organizer: "organizer",
-  attendee: "attendee",
-} as const;
+// const roles = {
+//   organizer: "organizer",
+//   attendee: "attendee",
+// } as const;
 
 // // create events
 // router.post("/", authMiddleware(roles.organizer), eventsController.createEvent);
@@ -32,4 +32,4 @@ const roles = {
 //   eventsController.deleteEvent,
 // );
 
-export const eventRoute = router;
+// export const eventRoute = router;
