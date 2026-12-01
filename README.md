@@ -5,7 +5,7 @@ A RESTful backend for managing events, user authentication, ticket bookings, and
 <p align="center">
   <a href="https://eventhive-one.vercel.app/">Live API</a> ·
   <a href="https://github.com/soumicshahriar/eventhive-backend">GitHub Repository</a> ·
-  <a href="INTERVIEW_VIDEO_URL">Interview Video</a>
+  <a href="https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing">Interview Video</a>
 </p>
 
 ---
@@ -408,7 +408,7 @@ The following two topics demonstrate the most important backend engineering deci
 
 ### Interview Video
 
-**Video link:** [Watch EventHive Interview](INTERVIEW_VIDEO_URL)
+**Video link:** [Watch EventHive Interview](https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing)
 
 The video covers the architecture and database design of EventHive, followed by an explanation of transaction management and concurrency control.
 
@@ -418,7 +418,7 @@ The video covers the architecture and database design of EventHive, followed by 
 
 - **Live API:** https://eventhive-one.vercel.app/
 - **GitHub:** https://github.com/soumicshahriar/eventhive-backend
-- **Interview Video:** Replace `INTERVIEW_VIDEO_URL` with your actual Google Drive share link.
+- **Interview Video:** https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing
 
 ---
 
