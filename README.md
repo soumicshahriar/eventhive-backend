@@ -3,7 +3,7 @@
 A RESTful backend for managing events, user authentication, ticket bookings, and seat availability. Built with Node.js, Express, TypeScript, and PostgreSQL, with transaction-safe booking operations to prevent ticket overselling.
 
 <p align="center">
-  <a href="https://eventhive-one.vercel.app/">Live API</a> ·
+  <a href="https://eventhive-one.vercel.app/">Live Url</a> ·
   <a href="https://github.com/soumicshahriar/eventhive-backend">GitHub Repository</a> ·
   <a href="https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing">Interview Video</a>
 </p>
