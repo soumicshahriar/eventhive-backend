@@ -126,7 +126,7 @@ const deleteEvent = async (id: number) => {
     `SELECT * FROM bookings WHERE event_id= $1 AND status='confirmed'`,
     [id],
   );
-  if (bookings.rowCount === 1) {
+  if (Number(bookings.rowCount) > 0) {
     throw new AppError(
       400,
       "Cannot delete event because confirmed bookings exist",
