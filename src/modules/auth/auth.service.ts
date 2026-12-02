@@ -8,7 +8,7 @@ import { config } from "../../config/env";
 // sign up
 const signup = async (payload: ISingup) => {
   // check the email already registered or not
-  const existingUser = await authRepository.findUserByEmail(payload?.email);
+  const existingUser = await authRepository.findUserByEmail(payload.email);
   // console.log(existingUser);
   if (existingUser) {
     throw new AppError(409, "email already registered");
@@ -33,6 +33,7 @@ const signup = async (payload: ISingup) => {
     return result;
   } catch (error) {
     console.log(error);
+    throw error;
   }
 };
 

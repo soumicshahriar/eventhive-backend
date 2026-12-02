@@ -3,16 +3,13 @@ import { authService } from "./auth.service";
 
 // sign up
 const signup = async (req: Request, res: Response) => {
-  try {
-    const result = await authService.signup(req?.body);
-    res.status(201).json({
-      success: true,
-      message: "User registered successfully",
-      data: result,
-    });
-  } catch (error) {
-    throw error;
-  }
+  const result = await authService.signup(req.body);
+  console.log("from auth controller", result);
+  res.status(201).json({
+    success: true,
+    message: "User registered successfully",
+    data: result,
+  });
 };
 
 // login

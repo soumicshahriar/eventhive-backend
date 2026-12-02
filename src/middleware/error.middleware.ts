@@ -3,6 +3,7 @@ import { AppError } from "../utils/AppError";
 
 export const globalErrorHandler = (
   error: unknown,
+  req: Request,
   res: Response,
   next: NextFunction,
 ) => {
