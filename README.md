@@ -3,9 +3,9 @@
 A RESTful backend for managing events, user authentication, ticket bookings, and seat availability. Built with Node.js, Express, TypeScript, and PostgreSQL, with transaction-safe booking operations to prevent ticket overselling.
 
 <p align="center">
-  <a href="https://eventhive-one.vercel.app/">Live Url</a> ·
+  <a href="https://eventhive-one.vercel.app/">live URL</a> ·
   <a href="https://github.com/soumicshahriar/eventhive-backend">GitHub Repository</a> ·
-  <a href="https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing">Interview Video</a>
+  <a href="https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing">video link</a>
 </p>
 
 ---
@@ -171,7 +171,7 @@ npm install
 
 Create a `.env.example` file in the project root.
 
-```env
+```env.example
 PORT=3000
 DATABASE_URL="postgresql://username:password@host:5432/database?sslmode=require"
 JWT_SECRET="your_strong_random_secret"
@@ -221,7 +221,7 @@ JWT_EXPIRES_IN=7d
 5. Ensure the Express application is configured with a Vercel-compatible entry point that exports the Express app.
 6. Deploy the project and verify the health endpoint.
 
-**Live API:** https://eventhive-one.vercel.app/
+**Live URL:** https://eventhive-one.vercel.app/
 
 Note: Vercel supports Express application detection. Confirm that the application entry point exports the Express instance before deployment. The local `npm start` command is not necessarily a Vercel deployment configuration requirement.
 
@@ -408,7 +408,7 @@ The following two topics demonstrate the most important backend engineering deci
 
 ### Interview Video
 
-**Video link:** [Watch EventHive Interview](https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing)
+**video link:** [Watch EventHive Interview](https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing)
 
 The video covers the architecture and database design of EventHive, followed by an explanation of transaction management and concurrency control.
 
@@ -416,9 +416,9 @@ The video covers the architecture and database design of EventHive, followed by 
 
 ## Project Links
 
-- **Live API:** https://eventhive-one.vercel.app/
+- **live URL:** https://eventhive-one.vercel.app/
 - **GitHub:** https://github.com/soumicshahriar/eventhive-backend
-- **Interview Video:** https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing
+- **video link:** https://drive.google.com/file/d/1uGuvWvHJuOThQBoGIfLoZuQTb95X4sj4/view?usp=sharing
 
 ---
 
